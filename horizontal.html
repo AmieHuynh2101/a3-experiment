@@ -1,1 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Horizontal Bar Chart</title>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
 
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: white;
+    }
+    button {
+      padding: 10px 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Horizontal Bar Chart</h2>
+  <div id="chart"></div>
+
+  <p>
+    What percentage is the smaller marked value of the larger marked value
+  </p>
+  <button onclick="newChart()">Generate New Chart</button>
+
+  <script>
+    //Generate data
+    function generateData(){
+      const count = 5 + Math.floor(Math.random() * 6);
+      return Array.from(
+        { length: count },
+        () => Math.floor(Math.random() * 100) + 1
+        );
+    }
+    //Random select two different bars
+    function selectMarkedValues(data){
+      const first = Math.floor(Math.random() * data.length);
+
+      let second;
+      do {
+        second = Math.floor(Math.random() * data.length);
+      } while (first === second);
+      return [first, second];
+    }
+    //Draw horizontal bar chart
+    function drawHorizontalBar(data, marked){
+      d3.select("#chart").html("");
+      const width = 500;
+      const height = 350;
+      const margin = 30;
+
+      const svg = d3.select("#chart")
+        .append("svg")
+        .attr("width", width)
+        .attr("height", height);
+
+      // Scale for bar length
+      const x = d3.scaleLinear()
+        .domain([0,100])
+        .range([margin, width - margin]);
+     // Scale for bar position
+      const y = d3.scaleBand()
+        .domain(d3.range(data.length))
+        .range([margin, height - margin])
+        .padding(0.25);
+      //Draw bars
+      svg.selectAll("rect")
+        .data(data)
+        .enter()
+        .append("rect")
+        .attr("x", margin)
+        .attr("y", (d,i) => y(i))
+        .attr("width", d => x(d) - margin)
+        .attr("height", y.bandwidth())
+        .attr("fill", "white")
+        .attr("stroke", "black");
+      // Mark two bars with dots
+      svg.selectAll(".marker")
+        .data(marked)
+        .enter()
+        .append("circle")
+        .attr("class", "marker")
+        .attr("cx", i => margin + Math.min(10, (x(data[i]) - margin) / 2))
+        .attr("cy", i => y(i) + y.bandwidth()/2)
+        .attr("r", i => Math.min(3, (x(data[i]) - margin) / 3))
+        .attr("fill", "black");
+    }
+    //Generate and display a new chart
+    function newChart(){
+      const data = generateData();
+      const marked = selectMarkedValues(data);
+      drawHorizontalBar(data, marked);
+    }
+    // Display the first chart
+    newChart()
+    
+        
+  </script>
+</body>
+</html>
