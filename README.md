@@ -103,6 +103,8 @@ These results are consistent with our hypothesis that comparing lengths is gener
 
 The difference between vertical and horizontal bar charts was relatively small. Their confidence intervals also overlap considerably, so the results do not provide strong evidence that one bar chart orientation is better than the other.
 
+Compared with Cleveland and McGill's experiment and the more recent crowdsourced replication, our results show a similar pattern. Both vertical and horizontal bar charts produced lower average errors than the pie chart. This is consistent with previous findings that comparisons based on position and length are generally more accurate than comparisons based on angles. Although the exact error scores differ, the overall ranking is consistent with the findings of the previous studies.
+
 These results are preliminary until the recorded responses have been verified as independent human participant data
 
 ---
@@ -134,9 +136,9 @@ The three visualization types have slightly different dimensions and visual char
 
 ---
 ## Conclusion
-Our experiment demonstrates how different visualization types can influence numerical estimation accuracy. Based on the recorded results, both vertical and horizontal bar charts performed better than pie charts.
+Our experiment demonstrates how different visualization types can influence the accuracy of numerical estimation. Based on the recorded results, both vertical and horizontal bar charts performed better than pie charts.
 
-The relatively similar performance of the two bar chart orientations suggests that orientation may have less influence on estimation accuracy than the difference between length based an angle based visualization
+The relatively similar performance of the two bar chart orientations suggests that orientation may have less influence on estimation accuracy than the difference between length and angle visualization types
 
 Overall, the results are consistent with the general finding of Cleveland and McGill's graphical perception research
 
