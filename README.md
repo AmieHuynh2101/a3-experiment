@@ -27,17 +27,20 @@ We also hypothesized that vertical and horizontal bar charts would have relative
 ---
 ## Experiment Design
 ## Vertical Bar Chart
-Image: 
+<img width="736" height="502" alt="image" src="https://github.com/user-attachments/assets/2ad09eba-02d8-42ee-a8e9-b6f41fb54cb4" />
+
 
 The vertical bar chart represents numerical values using the heights of bars. Two bars are marked with black dots near the bottom. Participants compare the heights of the marked bars to estimate the percentage
 
 ## Horizontal Bar Chart
-Image: 
+<img width="743" height="505" alt="image" src="https://github.com/user-attachments/assets/236bb3c0-5c34-478a-bbc3-b4e2cbeca7a4" />
+
 
 The horizontal bar chart represents numerical values using the lengths of horizontal bars. Two bars are marked with black dots near the left side. This visualization allows us to investigate whether changing the orientation of a bar chart affects estimation accuracy,
 
 ## Pie Chart
-Image:
+<img width="620" height="484" alt="image" src="https://github.com/user-attachments/assets/67dcfbae-5829-41a8-97a6-ac3f3638e31c" />
+
 
 The pie chart represents numerical values as proportional slices of a circle. Two slices are marked with black dots. Participants compare the sizes of the marked slices to estimate the percentage.
 
