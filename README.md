@@ -96,6 +96,7 @@ The visualization rankings are:
 | 2 | Horizontal Bar Chart | 1.704 | 1.160 | 2.291 |
 | 3 | Pie Chart | 2.440 | 1.823 | 3.099 |
 
+<img width="1653" height="993" alt="image" src="https://github.com/user-attachments/assets/11d8d130-b056-46f8-9175-f25a03706be3" />
 The vertical bar chart achieved the lowest average error, followed closely by the horizontal bar chart. The pie chart had the highest average error among the three visualization types.
 
 These results are consistent with our hypothesis that comparing lengths is generally easier than comparing the angles and areas of pie chart slices.
