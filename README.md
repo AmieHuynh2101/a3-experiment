@@ -2,6 +2,7 @@ Assignment 3 - Replicating a Classic Experiment
 ===
 
 ## Experiment Link
+https://amiehuynh2101.github.io/a3-experiment/
 
 ---
 ## Project Overview
