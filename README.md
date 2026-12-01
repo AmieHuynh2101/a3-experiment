@@ -47,11 +47,11 @@ The pie chart represents numerical values as proportional slices of a circle. Tw
 
 ---
 ## Data Generation
-For each trial, five numerical values are generated, and two distinct data points are randomly selected for comparison.
+For each trial, five to ten numerical values are generated, and two distinct data points are randomly selected for comparison.
 
 The target percentage ranges from 5% to 95%, increasing in increments of 5%, with an additional 50% trial to provide 20 trials for each visualization type.
 
-The larger marker value is randomly generated between 50 and 100. The smaller marker value is calculated based on the target percentage.
+The larger marked value is randomly generated between 50 and 100. The smaller marked value is calculated based on the target percentage.
 
 All 60 trials are shuffled before the experiment begins. This reduces the potential influence of chart order and ensures that each visualization type covers the same range of percentages.
 
