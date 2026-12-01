@@ -23,7 +23,7 @@ Research Question: How does the type and orientation of a visualization affect t
 
 Our hypothesis is that vertical and horizontal bar charts will produce lower estimation errors than pie charts because comparing lengths along a common baseline is easier than comparing angles and areas.
 
-We also hypothesized that vertical and horizontal bar charts would have relatively similar performance because both represent numerical values through length
+We also hypothesized that vertical and horizontal bar charts would have relatively similar performance because both represent numerical values through length.
 
 ---
 ## Experiment Design
@@ -31,13 +31,13 @@ We also hypothesized that vertical and horizontal bar charts would have relative
 <img width="736" height="502" alt="image" src="https://github.com/user-attachments/assets/2ad09eba-02d8-42ee-a8e9-b6f41fb54cb4" />
 
 
-The vertical bar chart represents numerical values using the heights of bars. Two bars are marked with black dots near the bottom. Participants compare the heights of the marked bars to estimate the percentage
+The vertical bar chart represents numerical values using the heights of bars. Two bars are marked with black dots near the bottom. Participants compare the heights of the marked bars to estimate the percentage.
 
 ## Horizontal Bar Chart
 <img width="743" height="505" alt="image" src="https://github.com/user-attachments/assets/236bb3c0-5c34-478a-bbc3-b4e2cbeca7a4" />
 
 
-The horizontal bar chart represents numerical values using the lengths of horizontal bars. Two bars are marked with black dots near the left side. This visualization allows us to investigate whether changing the orientation of a bar chart affects estimation accuracy,
+The horizontal bar chart represents numerical values using the lengths of horizontal bars. Two bars are marked with black dots near the left side. This visualization allows us to investigate whether changing the orientation of a bar chart affects estimation accuracy.
 
 ## Pie Chart
 <img width="620" height="484" alt="image" src="https://github.com/user-attachments/assets/67dcfbae-5829-41a8-97a6-ac3f3638e31c" />
@@ -57,7 +57,7 @@ All 60 trials are shuffled before the experiment begins. This reduces the potent
 
 ---
 ## Data Collection
-Participants enter their names before beginning the experiment and submit their estimated percentages after viewing each visualization
+Participants enter their names before beginning the experiment and submit their estimated percentages after viewing each visualization.
 
 The experiment automatically records the following information:
 + Participant name
@@ -67,7 +67,7 @@ The experiment automatically records the following information:
 + Reported percentage
 + Log2 error
 
-After completing all 60 trials, the participant can download their result as a CSV file. The individual results are then combined into a master dataset for analysis
+After completing all 60 trials, the participant can download their result as a CSV file. The individual results are then combined into a master dataset for analysis.
 
 The current master dataset contains:
 |Category | Number |
@@ -84,11 +84,11 @@ We used Cleveland and McGill's logarithmic error equation to measure estimation 
 
 The true percentage is calculated by dividing the smaller marked value by the larger marked value and multiplying the result by 100.
 
-When the reported percentage exactly matches the true percentage, the error is set to zero. A lower average log2 error indicates better estimation accuracy
+When the reported percentage exactly matches the true percentage, the error is set to zero. A lower average log2 error indicates better estimation accuracy.
 
 ---
 ## Result and Analysis
-The average log2 error for each visualization type was calculated using the collected data in Excel. Bootstrapped 95% confidence intervals were calculated using 10000 resamples at the participant ID level
+The average log2 error for each visualization type was calculated using the collected data in Excel. Bootstrapped 95% confidence intervals were calculated using 10000 resamples at the participant ID level.
 
 The visualization rankings are: 
 | Rank | Visualization | Average Log2 Error | Lower 95% CI | Upper 95% CI
@@ -106,7 +106,7 @@ The difference between vertical and horizontal bar charts was relatively small. 
 
 Compared with Cleveland and McGill's experiment and the more recent crowdsourced replication, our results show a similar pattern. Both vertical and horizontal bar charts produced lower average errors than the pie chart. This is consistent with previous findings that comparisons based on position and length are generally more accurate than comparisons based on angles. Although the exact error scores differ, the overall ranking is consistent with the findings of the previous studies.
 
-These results are preliminary until the recorded responses have been verified as independent human participant data
+These results are preliminary until the recorded responses have been verified as independent human participant data.
 
 ---
 ## Technical Achievements
@@ -133,16 +133,12 @@ The experiment has a relatively small sample size, which may limit how broadly t
 
 Although the target percentages are consistent across visualization type, the remaining data values are randomly generated for each trial. Differences in chart composition may also influence participants' estimates.
 
-The three visualization types have slightly different dimensions and visual characteristics, which may introduce additional factors beyond the type of visual encoding being tested
+The three visualization types have slightly different dimensions and visual characteristics, which may introduce additional factors beyond the type of visual encoding being tested.
 
 ---
 ## Conclusion
 Our experiment demonstrates how different visualization types can influence the accuracy of numerical estimation. Based on the recorded results, both vertical and horizontal bar charts performed better than pie charts.
 
-The relatively similar performance of the two bar chart orientations suggests that orientation may have less influence on estimation accuracy than the difference between length and angle visualization types
+The relatively similar performance of the two bar chart orientations suggests that orientation may have less influence on estimation accuracy than the difference between length and angle visualization types.
 
-Overall, the results are consistent with the general finding of Cleveland and McGill's graphical perception research
-
-
-
-
+Overall, the results are consistent with the general finding of Cleveland and McGill's graphical perception research.
