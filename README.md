@@ -6,14 +6,14 @@ https://amiehuynh2101.github.io/a3-experiment/
 
 ---
 ## Project Overview
-The goal of this project is to investigate how different types of visualizations affect people's ability to accurately compare numerical values. Our experiment is based on Cleveland and McGill's 1984 study on graphical perception and Heer and Bostock's 2010 replication
+The goal of this project is to investigate how different types of visualizations affect people's ability to accurately compare numerical values. Our experiment is based on Cleveland and McGill's 1984 study on graphical perception and Heer and Bostock's 2010 replication.
 
 We implemented three different visualizations using D3.js:
 + Vertical Bar Chart
 + Horizontal Bar Chart
 + Pie Chart
 
-In each trial, participants are presented with a chart containing five data points, with two values marked by black dots. Participants are asked to estimate what percentage the smaller marked value is of the larger marked value.
+In each trial, participants are presented with a chart containing five to ten data points, with two values marked by black dots. Participants are asked to estimate what percentage the smaller marked value is of the larger marked value.
 
 The experiment consists of 60 randomized trials, with 20 trials for each visualization type.
 
